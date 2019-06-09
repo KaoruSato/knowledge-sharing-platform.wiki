@@ -20,17 +20,16 @@ Generate 3 files: GPATH, GRTAGS, GTAGS.
 If you are using Git, above 3 files should be in **.gitignore** directory.
 
 In **~/.vimrc**, I added the following lines
-`
-nnoremap <C-h> :Gtags -f %<CR>   " Display all functions in the editing file
 
-nnoremap <C-j> :GtagsCursor<CR>   " Jump to definition
+`nnoremap <C-h> :Gtags -f %<CR>`   Display all functions in the editing file
 
-nnoremap <C-n> :cn<CR>   " move in quicklist tab
-nnoremap <C-p> :cp<CR>   " move in quicklist tab
+`nnoremap <C-j> :GtagsCursor<CR>`   Jump to definition
 
-nnoremap <C-g> :Gtags    " short cut for grep
+`nnoremap <C-n> :cn<CR>`   move in quicklist tab
+`nnoremap <C-p> :cp<CR>`   move in quicklist tab
 
-`
+`nnoremap <C-g> :Gtags`    short cut for grep
+
 The followings are also important commnad in gtags:
 
 `<C-g> -g "A STRING"`   Grep a string
