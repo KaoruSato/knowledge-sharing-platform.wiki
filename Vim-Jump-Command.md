@@ -26,6 +26,7 @@ In **~/.vimrc**, I added the following lines
 `nnoremap <C-j> :GtagsCursor<CR>`   Jump to definition
 
 `nnoremap <C-n> :cn<CR>`   move in quicklist tab
+
 `nnoremap <C-p> :cp<CR>`   move in quicklist tab
 
 `nnoremap <C-g> :Gtags`    short cut for grep
