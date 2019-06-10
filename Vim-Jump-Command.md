@@ -34,3 +34,5 @@ In **~/.vimrc**, I added the following lines
 The followings are also important commnad in gtags:
 
 `<C-g> -g "A STRING"`   Grep a string
+
+`<C-o>`   Return to the origin of jump
