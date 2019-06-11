@@ -1,0 +1,1 @@
+`$ git clone [github url]`   Clone github repository to local machine
